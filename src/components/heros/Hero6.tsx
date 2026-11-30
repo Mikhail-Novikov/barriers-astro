@@ -365,7 +365,7 @@ export default function Hero6(): JSX.Element {
                   } : undefined}
                 />
 
-                {activeImage.images.length > 0 && (
+                {activeImage.images.length > 1 && (
                   !screen.md ? (
                     <PaginationDots
                       className="relative z-10 py-3 shrink-0 md:pt-4"
