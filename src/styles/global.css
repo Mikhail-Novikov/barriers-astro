@@ -5,6 +5,7 @@
 @import "./components/header";
 @import "./components/gallery-eq";
 @import "./components/fancybox";
+@import "./components/hero11.css";
 
 @font-face {
   font-family: 'Roboto-Regular';

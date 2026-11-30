@@ -1,0 +1,116 @@
+.hero11-slider {
+  --bs-content: calc(100% - 32px);
+  --bs-gutter: 16px;
+  --bs-gap: 20px;
+  --bs-slide: min(80%, var(--bs-content));
+}
+
+.hero11-slider .hero11-slider__track {
+  flex-direction: column;
+  overflow: visible;
+  scroll-padding: 0;
+  scroll-snap-type: none;
+}
+
+.hero11-slider .hero11-slider__track:focus-visible {
+  outline: 2px solid var(--color-grey-700);
+  outline-offset: 3px;
+}
+
+.hero11-slider .hero11-slider__track.is-pointer-down {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media (min-width: 712px) and (max-width: 1018px) {
+  .hero11-slider .hero11-slider__track {
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-padding-inline-start: var(--bs-edge);
+    scroll-snap-type: x mandatory;
+  }
+
+  .hero11-slider .hero11-slider__track.is-dragging {
+    scroll-snap-type: none;
+  }
+
+  .hero11-slider .hero11-slide {
+    flex: 0 0 var(--bs-slide);
+  }
+}
+
+@media (min-width: 1019px) {
+  .hero11-slider .hero11-slider__track {
+    display: grid;
+    width: var(--bs-content);
+    max-width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--bs-gap);
+    overflow: visible;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+@media (max-width: 711px), (min-width: 1019px) {
+  .hero11-slider .hero11-slider__track.is-grab,
+  .hero11-slider .hero11-slider__track.is-dragging {
+    cursor: auto;
+  }
+}
+
+@media (min-width: 450px) {
+  .hero11-slider {
+    --bs-content: 400px;
+  }
+}
+
+@media (min-width: 600px) {
+  .hero11-slider {
+    --bs-content: 504px;
+  }
+}
+
+@media (min-width: 712px) {
+  .hero11-slider {
+    --bs-content: 616px;
+  }
+}
+
+@media (min-width: 1019px) {
+  .hero11-slider {
+    --bs-content: 923px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero11-slider {
+    --bs-content: 1104px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .hero11-slider {
+    --bs-content: 1304px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .hero11-slider {
+    --bs-content: 1400px;
+    --bs-gap: 24px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .hero11-slider {
+    --bs-content: 1600px;
+  }
+}
+
+@media (min-width: 1921px) {
+  .hero11-slider {
+    --bs-content: 1672px;
+  }
+}
