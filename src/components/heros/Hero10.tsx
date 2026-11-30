@@ -130,7 +130,7 @@ const solutions: Solution[] = [
     title: "Бизнес-центр или офис",
     image: publicAsset("/img/ready‑made-solutions/business-center.webp"),
     price: "151 020 ₽",
-    description: "Шлагбаум <span class='whitespace-nowrap'>GS04.1</span>&nbsp;с прямоугольной стрелой 4,3&nbsp;м и&nbsp;опорной стойкой <span class='whitespace-nowrap'>GBS1</span>",
+    description: "Шлагбаум <span class='whitespace-nowrap'>GS04.1</span>&nbsp;с прямоугольной стрелой 4,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Презентабельный внешний вид, удобный доступ сотрудников и&nbsp;посетителей, средний поток, работа в&nbsp;составе СКУД или парковочной системы.",
     important: "Доступ сотрудников и&nbsp;посетителей по&nbsp;картам и&nbsp;брелокам.",
@@ -150,7 +150,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/residential-garage.webp"),
     price: "127 862 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GS14</span> с&nbsp;круглой стрелой 4,3&nbsp;м, опорной стойка <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов <span class='whitespace-nowrap'>GD1</span>",
+      "Шлагбаум <span class='whitespace-nowrap'>GS14</span> с&nbsp;круглой стрелой 4,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics: "Въезд для своих, бюджетное решение, низкий поток.",
     important:
       "Доступ по брелокам; GSM-модуль не используется, чтобы не провоцировать утечку номера.",
@@ -170,7 +170,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/residential-garage.webp"),
     price: "127 862 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GS14</span> с&nbsp;круглой стрелой 4,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов <span class='whitespace-nowrap'>GD1</span>",
+      "Шлагбаум <span class='whitespace-nowrap'>GS14</span> с&nbsp;круглой стрелой 4,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Бюджетное решение, удобный доступ жильцам и&nbsp;возможность пропускать доставку в&nbsp;закрытый двор.",
     additions: [
@@ -190,7 +190,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/snt.webp"),
     price: "147 871 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GS16</span> с&nbsp;круглой стрелой 6,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов <span class='whitespace-nowrap'>GD1</span>",
+      "Шлагбаум <span class='whitespace-nowrap'>GS16</span> с&nbsp;круглой стрелой 6,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Бюджетное решение, удобный доступ жильцам и возможность пропускать доставку в закрытый двор.",
     additions: [
@@ -209,7 +209,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/underground-parking.webp"),
     price: "159 706 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GS04.1</span> с&nbsp;прямоугольной стрелой 3&nbsp;м и&nbsp;шарниром для складной стрелы <span class='whitespace-nowrap'>GBF1</span>",
+      "Шлагбаум <span class='whitespace-nowrap'>GS04.1</span> с&nbsp;прямоугольной стрелой 3&nbsp;м, шарниром для складной стрелы <span class='whitespace-nowrap'>GBF1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Бюджетное решение, удобный доступ жильцам и возможность пропускать доставку в закрытый двор.",
     additions: [
@@ -224,7 +224,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/parking-space.webp"),
     price: "183 297 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GF03.1</span> с&nbsp;круглой стрелой 3&nbsp;м и&nbsp;буфером",
+      "Шлагбаум <span class='whitespace-nowrap'>GF03.1</span> с&nbsp;круглой стрелой 3&nbsp;м, буфером и&nbsp;комплектом фотоэлементов",
     specifics: "Бюджетное решение, широкий проезд для техники, низкий поток.",
     additions: [
       ADDITION_TEXT.photoelectricStand,
@@ -238,7 +238,7 @@ const solutions: Solution[] = [
     image: publicAsset("/img/ready‑made-solutions/checkpoint.webp"),
     price: "164 186 ₽",
     description:
-      "Шлагбаум <span class='whitespace-nowrap'>GS06.1</span> с&nbsp;круглой стрелой 6,3&nbsp;м и&nbsp;опорной стойкой <span class='whitespace-nowrap'>GBS1</span>",
+      "Шлагбаум <span class='whitespace-nowrap'>GS06.1</span> с&nbsp;круглой стрелой 6,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Ограниченное пространство, работа в составе парковочной системы.",
     important: "Нужны элементы подсветки, чтобы избежать аварий.",
@@ -256,7 +256,7 @@ const solutions: Solution[] = [
     title: "<span class='whitespace-nowrap'>КПП</span> — холодный климат",
     image: publicAsset("/img/ready‑made-solutions/checkpoint-north.webp"),
     price: "202 515 ₽",
-    description: "Шлагбаум <span class='whitespace-nowrap'>GS14N</span> с&nbsp;круглой стрелой 4,3&nbsp;м и&nbsp;опорной стойкой <span class='whitespace-nowrap'>GBS1</span>",
+    description: "Шлагбаум <span class='whitespace-nowrap'>GS14N</span> с&nbsp;круглой стрелой 4,3&nbsp;м, опорной стойкой <span class='whitespace-nowrap'>GBS1</span> и&nbsp;комплектом фотоэлементов",
     specifics:
       "Широкий проезд, удобный доступ сотрудникам, высокий поток посетителей, работа в&nbsp;составе СКУД.",
     important:
@@ -274,7 +274,7 @@ const solutions: Solution[] = [
     title: "Открытая парковка — холодный климат",
     image: publicAsset("/img/ready‑made-solutions/parking-north.webp"),
     price: "252 017 ₽",
-    description: "Шлагбаум <span class='whitespace-nowrap'>GF13N</span> с&nbsp;круглой стрелой 3&nbsp;м и&nbsp;буфером",
+    description: "Шлагбаум <span class='whitespace-nowrap'>GF13N</span> с&nbsp;круглой стрелой 3&nbsp;м, буфером и&nbsp;комплектом фотоэлементов",
     specifics:
       "Широкий проезд, удобный доступ сотрудникам, высокий поток посетителей, работа в&nbsp;составе СКУД.",
     important:
