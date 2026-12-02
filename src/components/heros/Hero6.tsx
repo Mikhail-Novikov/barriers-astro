@@ -347,13 +347,13 @@ export default function Hero6(): JSX.Element {
           contentClassName="w-full max-w-[1600px] h-full xl:h-[900px] overflow-hidden bg-white md:rounded-2xl"
         >
           {activeImage && (
-            <div className="flex flex-col items-center justify-between xl:flex-row h-full px-4 md:px-8 xl:px-[66px]">
+            <div className="flex flex-col items-center justify-between xl:flex-row h-full px-4 md:px-8 xl:px-[166px]">
               <div className="flex flex-col min-w-0 min-h-0 bg-white md:items-center xl:items-start">
                 <ZoomableImage
                   src={activeImage.src}
                   alt={activeImage.barrier.fullName}
-                  className="w-full bg-white mt-15 lg:mt-0"
-                  imgClassName="max-w-full shrink-0 max-w-[800px] h-[250px] sm:h-[500px]"
+                  className="w-full bg-white border-gray-400 rounded-2xl mt-15 lg:mt-0"
+                  imgClassName="max-w-full shrink-0 w-[800px] h-[250px] sm:h-[500px] p-8"
                   onSwipe={!screen.sm ? (direction) => {
                     const currentIndex = activeImage.images.findIndex(
                       (image) => image.src === activeImage.src,
@@ -381,7 +381,7 @@ export default function Hero6(): JSX.Element {
                       getItemLabel={(index) => `Показать изображение ${index + 1}`}
                     />
                   ) : (
-                    <div className="flex items-center gap-2 py-3 shrink-0 md:pt-4 xl:pl-10">
+                    <div className="flex items-center gap-2 py-3 border-gray-400 shrink-0 md:pt-4 xl:pl-0 rounded-2xl">
                       {thumbnailNavigation.hasOverflow && (
                         <button
                           type="button"
@@ -438,7 +438,7 @@ export default function Hero6(): JSX.Element {
                 )}
               </div>
 
-              <aside className="overflow-y-auto pt-4 pb-10 md:pt-8 xl:pt-15 xl:max-h-full lg:max-w-[470px] bg-white text-left text-grey-1000 flex flex-col">
+              <aside className="overflow-y-auto pt-4 pb-10 md:pt-8 xl:pt-15 xl:pl-5 xl:max-h-full lg:max-w-[470px] bg-white text-left text-grey-1000 flex flex-col">
                 <h3 className="mb-4 text-2xl text-black lg:mb-7 2xl:text-3xl/10 font-manrope-semibold">
                   {activeImage.barrier.fullName}
                 </h3>
